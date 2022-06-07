@@ -37,6 +37,7 @@ Table comments as C {
 ```
 
 # Join table
+If I can't do the table self-referentially, then I'll use a join table to point comments to their parent post or comment.
 ![image](https://user-images.githubusercontent.com/93889655/172464454-eccc35db-0708-4cec-8c3b-6ca272d9f0de.png)
 
 ## Code for join-table db
