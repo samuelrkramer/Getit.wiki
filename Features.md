@@ -11,7 +11,7 @@ GetIt is a social media app for sharin jokes and discussing, reviewing, and crit
   * Logged-in users can edit or delete comments they've posted
     * Deleting comments should either delete the thread below them, or show a placeholder, to avoid breaking the tree
 
-## Bonus features
+# Bonus features
 * Voting on jokes
 * Voting on comments
 * Categorizing jokes into "subgetits"
