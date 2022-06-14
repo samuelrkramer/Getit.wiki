@@ -2,7 +2,7 @@ If you are a grader or potential employer, please stop reading now.
 
 Or don't, since I'm not sure I'm trying to hide this.
 
-* Going from the edit post form directly to the create post form does not de-populate the form from the post previously being edited.
+* ~Going from the edit post form directly to the create post form does not de-populate the form from the post previously being edited.~ **Now it clears the form when going to the new post page, and even re-populates everything from the post being edited if you go back.**
 * ~Editing a post (and probably everything else too) doesn't update the `updated_at` column. I might never use that but I still want it working.~ **Don't invoke the `datetime.now()` and it won't use the same time the server was started each time.**
 * ~Can't make comment form disappear... *yet*~ **The function that did this was getting passed improperly as a prop, and just evaluating out to `true` instead of being the function**
 * ~Comments on posts without comments end up going to post #1 instead of the right post.~ **lol it was the exact same bug as the one above this, just that `true` was getting typecast to 1 when it needed an integer.**
