@@ -1,7 +1,8 @@
 # 0: Posts 
 ### Front-End 
 - `/posts` Collective posts page
-- `/posts/new` Create posts page
+- `/newpost` Create posts page
+   - *changed from `/posts/new` in order to enable stylistic decisions with NavLinks*
 - `/posts/:postId` Individual post page
 - `/posts/:postId/edit` Edit posts page
 ### API 
