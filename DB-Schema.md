@@ -34,6 +34,16 @@ Table comments as C {
   created_at timestamp
   updated_at timestamp
 }
+
+Table votes as V {
+  id int [pk, increment]
+  userId int [ref: > U.id]
+  postId int [ref: > P.id]
+  commentId int [ref: > C.id]
+  value int
+  created_at timestamp
+  updated_at timestamp
+}
 ```
 
 # Join table
