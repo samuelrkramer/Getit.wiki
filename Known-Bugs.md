@@ -8,3 +8,4 @@ Or don't, since I'm not sure I'm trying to hide this.
 * ~Comments on posts without comments end up going to post #1 instead of the right post.~ **lol it was the exact same bug as the one above this, just that `true` was getting typecast to 1 when it needed an integer.**
 * ~Production doesn't work at all because of security issues on the `/api/posts` route?~ * **Got rid of one single character. It was a slash.**
 * Changing login state (logging in or logging out) doesn't reset the display of that user's votes. I don't know if there's any good way to do this, Reddit doesn't use React so they just refresh the whole thing.
+* * explore sending another API call when sessionuser changes
