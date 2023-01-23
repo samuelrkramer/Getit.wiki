@@ -18,3 +18,4 @@ Or don't, since I'm not sure I'm trying to hide this.
 * ~Changing login state (logging in or logging out) doesn't reset the display of that user's votes. I don't know if there's any good way to do this, Reddit doesn't use React so they just refresh the whole thing.~
   * ~explore sending another API call when sessionuser changes~
   * **It was even easier. just reset the vote state when sessionuser changes. https://github.com/samuelrkramer/Getit/pull/54**
+  * Nope, this is still a bug when logging in. All my fix did was use/ignore the myVote in the store, but I need to repopulate that when sessionuser changes.
